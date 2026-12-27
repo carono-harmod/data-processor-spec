@@ -1,0 +1,13 @@
+{
+  "id": "harmod.data.processor",
+  "version": "0.1.0",
+  "publisher": "harmod.data-processor",
+  "description": "Apply an independently specified processing capability to an input value and return its result.",
+  "operations": {
+    "process": {
+      "input": true,
+      "output": true,
+      "description": "Return an explicitly documented processing result or typed failure."
+    }
+  }
+}

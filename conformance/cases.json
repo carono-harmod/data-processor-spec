@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "fixture": "String processor prefixes 'Fixture: ' and rejects all non-string values.",
+  "cases": [
+    {
+      "id": "PROCESS-001",
+      "input": "hello",
+      "output": "Fixture: hello"
+    },
+    {
+      "id": "PROCESS-002",
+      "input": 17,
+      "error": "UNSUPPORTED_DATA"
+    },
+    {
+      "id": "PROCESS-003",
+      "scenario": "Choose another provider of the same declared contract; no consumer changes or automatic provider fallback.",
+      "expected": {
+        "explicitBinding": true,
+        "consumerUnchanged": true
+      }
+    }
+  ]
+}
